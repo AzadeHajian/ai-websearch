@@ -1,0 +1,12 @@
+langchain-mcp-adapters
+langgraph
+fastmcp
+ollama
+streamlit
+langchain-ollama
+langchain-core
+langchain-openai
+langsmith
+langchain
+httpx
+python-dotenv
